@@ -1,0 +1,357 @@
+{
+  "settings": [
+    {
+      "id": 14,
+      "label": "Load State",
+      "address": "0x40",
+      "type": "action",
+      "value": "0x12",
+      "resume_after": true,
+      "result": {
+        "address": "0x48",
+        "timeout_ms": 6000,
+        "messages": [
+          {
+            "value": 0,
+            "text": "State {12} Unable to load"
+          },
+          {
+            "value": 1,
+            "text": "State {12} loaded"
+          },
+          {
+            "value": 2,
+            "text": "No state available {12}"
+          },
+          {
+            "value": 3,
+            "text": "State {12} Busy... try again"
+          },
+          {
+            "value": 4,
+            "text": "No save for this game"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "label": "Save State",
+      "address": "0x40",
+      "type": "action",
+      "value": "0x11",
+      "resume_after": true,
+      "result": {
+        "address": "0x48",
+        "timeout_ms": 6000,
+        "messages": [
+          {
+            "value": 0,
+            "text": "State {12} Unable to save"
+          },
+          {
+            "value": 1,
+            "text": "State {12} saved"
+          },
+          {
+            "value": 3,
+            "text": "State {12} Busy.. try again"
+          },
+          {
+            "value": 4,
+            "text": "No save for this game"
+          }
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "label": "State Slot",
+      "address": "0x44",
+      "type": "list",
+      "default": "0x0",
+      "items": [
+        {
+          "label": "Slot 1",
+          "value": "0x0"
+        },
+        {
+          "label": "Slot 2",
+          "value": "0x1"
+        },
+        {
+          "label": "Slot 3",
+          "value": "0x2"
+        },
+        {
+          "label": "Slot 4",
+          "value": "0x3"
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "label": "Reset",
+      "address": "0x00000000",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "action",
+      "value": "0x1"
+    },
+    {
+      "id": 1,
+      "label": "Hide BG0",
+      "address": "0x00000004",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "checkbox",
+      "value": "0x1"
+    },
+    {
+      "id": 2,
+      "label": "Hide BG1",
+      "address": "0x00000008",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "checkbox",
+      "value": "0x1"
+    },
+    {
+      "id": 3,
+      "label": "Hide FG0",
+      "address": "0x0000000C",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "checkbox",
+      "value": "0x1"
+    },
+    {
+      "id": 4,
+      "label": "Hide sprites",
+      "address": "0x00000010",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "checkbox",
+      "value": "0x1"
+    },
+    {
+      "id": 5,
+      "label": "FM volume",
+      "address": "0x00000014",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "100%",
+          "value": "0x0"
+        },
+        {
+          "label": "12%",
+          "value": "0x1"
+        },
+        {
+          "label": "25%",
+          "value": "0x2"
+        },
+        {
+          "label": "50%",
+          "value": "0x3"
+        },
+        {
+          "label": "75%",
+          "value": "0x4"
+        },
+        {
+          "label": "150%",
+          "value": "0x5"
+        },
+        {
+          "label": "200%",
+          "value": "0x6"
+        },
+        {
+          "label": "Mute",
+          "value": "0x7"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "ADPCM-A volume",
+      "address": "0x00000018",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "100%",
+          "value": "0x0"
+        },
+        {
+          "label": "12%",
+          "value": "0x1"
+        },
+        {
+          "label": "25%",
+          "value": "0x2"
+        },
+        {
+          "label": "50%",
+          "value": "0x3"
+        },
+        {
+          "label": "75%",
+          "value": "0x4"
+        },
+        {
+          "label": "150%",
+          "value": "0x5"
+        },
+        {
+          "label": "200%",
+          "value": "0x6"
+        },
+        {
+          "label": "Mute",
+          "value": "0x7"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "ADPCM-B volume",
+      "address": "0x0000001C",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "100%",
+          "value": "0x0"
+        },
+        {
+          "label": "12%",
+          "value": "0x1"
+        },
+        {
+          "label": "25%",
+          "value": "0x2"
+        },
+        {
+          "label": "50%",
+          "value": "0x3"
+        },
+        {
+          "label": "75%",
+          "value": "0x4"
+        },
+        {
+          "label": "150%",
+          "value": "0x5"
+        },
+        {
+          "label": "200%",
+          "value": "0x6"
+        },
+        {
+          "label": "Mute",
+          "value": "0x7"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "PSG volume",
+      "address": "0x00000020",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "Polite",
+          "value": "0x0"
+        },
+        {
+          "label": "MAME",
+          "value": "0x1"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Clean pause",
+      "address": "0x00000024",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "checkbox",
+      "value": "0x1"
+    },
+    {
+      "id": 10,
+      "label": "SDRAM priority",
+      "address": "0x00000028",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "Round robin",
+          "value": "0x0"
+        },
+        {
+          "label": "Video first",
+          "value": "0x1"
+        },
+        {
+          "label": "CPU first",
+          "value": "0x2"
+        },
+        {
+          "label": "Video 75%",
+          "value": "0x3"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Sprite timing",
+      "address": "0x0000002C",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "Sync",
+          "value": "0x0"
+        },
+        {
+          "label": "PCB (Cadash)",
+          "value": "0x1"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Tate D-pad",
+      "address": "0x00000030",
+      "mask": "0xFFFFFFFF",
+      "default": "0x0",
+      "type": "list",
+      "items": [
+        {
+          "label": "Off",
+          "value": "0x0"
+        },
+        {
+          "label": "Left = Up",
+          "value": "0x1"
+        },
+        {
+          "label": "Right = Up",
+          "value": "0x2"
+        }
+      ]
+    }
+  ]
+}

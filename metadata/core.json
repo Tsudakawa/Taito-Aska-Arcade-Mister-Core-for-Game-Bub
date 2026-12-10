@@ -1,0 +1,12 @@
+{
+  "min_firmware": "1.1.0-beta.4",
+  "metadata": {
+    "id": "ToadyM.TaitoAsuka",
+    "name": "Taito Asuka",
+    "version": "1.0.0",
+    "author": "Mister / Toady M"
+  },
+  "bitstreams": [
+    { "target": "gamebub_rev4", "filename": "asuka_rev4.bit" }
+  ]
+}
